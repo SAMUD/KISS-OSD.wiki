@@ -2,11 +2,11 @@ Uncomment a commented line to activate it | Remove the // at the beginning of th
 
 
 
-##Videosystem 
+##Video system 
 `#define PAL`   
 `#define NTSC`     
-Uncomment the appropriate line for the videosystem you are using. Only one uncommented line is allowed.
-If you are unsure about your videosystem just use PAL (mostly Europe) and change to NTSC if there are problems.    
+Uncomment the appropriate line for the video system you are using. Only one uncommented line is allowed.
+If you are unsure about your video system just use PAL (mostly Europe) and change to NTSC if there are problems.    
    
 
 ##Pilotname
@@ -32,22 +32,22 @@ This is used to calculate and Display the right RPMs. For ~2205 motors this is u
 
 ##reduced mode channel config
 `#define RED_MODE_AUX_CHAN 4`   
-Select which channel from Aux1 to Aux4 from the Kiss FC is used for changing the display modes. Put 0 if you don't want different display modes.
+Select which channel from Aux1 to Aux4 from the Kiss FC is used for changing the display modes. Put 0 if you don't want different display modes.   
 Channel > 500                --> reduced mode 2  
 Channel between -500 and 500 --> normal mode   
 Channel >-500                --> reduced mode 1   
 
 
 ##Displayed datas in normal mode | reduced mode | reduced mode 2
-**WARNING:** If you turn off ´DISPLAY_LIPO_VOLTAGE´ or ´DISPLAY_MA_CONSUMPTION´ you won't be warned on Low Voltage or Capacity alarm. However the stage2 alarms will still be displayed.   
-Simply comment or uncomment the line (//) to disactivate or activate the option
+**WARNING:** If you turn off `DISPLAY_LIPO_VOLTAGE` or `DISPLAY_MA_CONSUMPTION` you won't be warned on Low Voltage or Capacity alarm. However, the stage2 alarms will still be displayed.   
+Simply comment or uncomment the line (//) to disactivate or activate the option    
 `#define DISPLAY_RC_THROTTLE`    
-`#define DISPLAY_COMB_CURRENT`    
-`#define DISPLAY_LIPO_VOLTAGE`   
-`#define DISPLAY_MA_CONSUMPTION`   
-`#define DISPLAY_ESC_KRPM`   
-`#define DISPLAY_ESC_CURRENT`   
-`#define DISPLAY_ESC_TEMPERATURE`   
+`#define DISPLAY_COMB_CURRENT`      _KISS 24A feature_   
+`#define DISPLAY_LIPO_VOLTAGE`     
+`#define DISPLAY_MA_CONSUMPTION`    _KISS 24A feature_   
+`#define DISPLAY_ESC_KRPM`          _KISS 24A feature_   
+`#define DISPLAY_ESC_CURRENT`       _KISS 24A feature_   
+`#define DISPLAY_ESC_TEMPERATURE`   _KISS 24A feature_   
 `#define DISPLAY_PILOTNAME`   
 `#define DISPLAY_TIMER`   
 `#define DISPLAY_ANGLE`   
@@ -69,11 +69,20 @@ The voltage at which the OSD will make the separation between a plugged in 3s an
 hysteresis for the voltage-alarm (Alarm will turn off if voltage goes higher than LowVoltage+hysteresis)  
 `const uint16_t MinimalCellVoltage2nd=320;`   
 When the per cell voltage goes under the setted value for some time and the Voltage is smaller than the Alarm voltage setted above there will be a big message displayed in the middle of the screen.
-Please pay attention that a per cell voltage smaller than 3.3V can harm LiPo-batteries.
-`const int8_t VoltageOffset=-10;`
-This will apply a general voltage offset for all voltage mesurements.
-`const char threeSBatteryDetected[]="3s bat - crit@ 10.5V";`   
-`const char fourSBatteryDetected[]=" 4s bat - crit@ 14.1V ";`   
+Please pay attention that a per cell voltage smaller than 3.3V can harm Lipo-batteries.   
+`const int8_t VoltageOffset=-10;`   
+This will apply a general voltage offset for all voltage measurements.   
+`const char threeSBatteryDetected[]="3s bat - crit@ 10.5V";`     
+`const char fourSBatteryDetected[]=" 4s bat - crit@ 14.1V ";`    
+The text message which is displayed when the battery has been detected.   
+
+##Capacity settings | _KISS 24A feature_
+`const uint16_t CapacityThreshold=1050;`    
+When this threshold is reached, the capacity will start to blink.
+`const uint16_t CapacityThreshold2ndStage=1200;`   
+When exceeding this value, there will be a text message displayed in the middle of the screen.  
+ 
+  
 
 
 
