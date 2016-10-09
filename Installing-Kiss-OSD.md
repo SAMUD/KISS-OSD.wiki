@@ -29,5 +29,6 @@
 * Extract the folder and open the 'Kiss_OSD.ino' file in Arduino
 * Select the right Programmer and Board in 'Tools' in Arduino
 * Change the settings at the beginning of the file to your preferences
+  * Each setting is explained at the beginning of the 'Kiss_OSD.ino' file or [here](https://github.com/SAMUD/KISS-OSD/wiki/OSD-Settings-explained) in the wiki
 * Compile and flash it
 * Go out flying 
