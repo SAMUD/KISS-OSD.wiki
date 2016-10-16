@@ -5,7 +5,7 @@ You have to be dissarmed and do Yaw right to open the menu. When you arm your FC
 ##In the menu:
 To navigate in the menu use Pitch up and down.   
 Values can be changed with the Roll stick.   
-Pages can be changed with Yaw left and right.
+Pages can be changed with Yaw left and right.   
 To see a small overview of what setting is doing what look [here](https://github.com/SAMUD/KISS-OSD/wiki/OSD-Settings-in-*.ino-file-explained)
 
 
