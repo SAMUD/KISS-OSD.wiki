@@ -16,6 +16,7 @@
 * Connect the OSD to the MWOSD-GUI through the buttons in the GUI.
   * If you are not able to connect check the COM-Port settings and check if MWOSD is already installed on your OSD. If it's not installed check [this](https://quadmeup.com/how-to-flash-mw-osd-to-micro-minimosd/):
 * In the section `font-tools` click on `select` and select one of the fonts included in the Kiss-OSD release
+   * Pay attention to the font you are using there are different font versions for older releases and newer releases. If you downloaded an newer release than V4.5.0 you will need to use the new font file. Otherwise you will have strange symbols instead of some usefull text.
 * Still in `font-tools` click on `Upload`. Wait until completed.
 * Click `Disconnect` and close the GUI
 * Now open Arduino and select the right Programmer and Board in `Tools`
@@ -31,4 +32,4 @@
 * Change the settings at the beginning of the file to your preferences
   * Each setting is explained at the beginning of the `Kiss_OSD.ino` file or [here](https://github.com/SAMUD/KISS-OSD/wiki/OSD-Settings-explained) in the wiki
 * Compile and flash it
-* Go out flying 
+* Go out flying and be happy :)
