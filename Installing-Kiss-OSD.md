@@ -2,8 +2,8 @@
 * [Download](https://www.arduino.cc/en/Main/OldSoftwareReleases) and install Arduino 1.0.5
 * [Download](https://github.com/SAMUD/KISS-OSD/releases) the latest release:
    * Download the `Source code.zip`
-* Extract the downloaded Kiss_OSD folder and copy the `MAX7456` folder to your Arduino `libraries` folder
-   * Usually somewhere like `C:\Program Files (x86)\Arduino\libraries\MAX7456` on a Windows machine.
+* Extract the downloaded Kiss_OSD folder and copy the `MAX7456` and `EEPROMEx` folder found in `KISS-OSD\Libraries` to your Arduino `libraries` folder
+   * Usually somewhere like `C:\Program Files (x86)\Arduino\libraries\MAX7456` and `C:\Program Files (x86)\Arduino\libraries\EEPROMEx` on a Windows machine.
 
 
 
