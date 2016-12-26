@@ -63,7 +63,7 @@ Voltages are converted like this: 11,23V --> 1123V
 `const uint16_t LowVoltage1st=350;`   
 `const uint16_t LowVoltage2nd=320;`   
 Low Voltage as a voltage per cell.       
-`const uint8_t VoltageAlarmAllowed=1;` 
+`const uint8_t VoltageAlarmAllowed=1;`     
 Turn on or off the Voltage alarm.        
 `const uint16_t hysteresis=5;`   
 hysteresis for the voltage-alarm (Alarm will turn off if voltage goes higher than LowVoltage+hysteresis)    
