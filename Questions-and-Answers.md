@@ -5,4 +5,4 @@ If you see this message even when there was no power problem or you didn't updat
 
 ### Suddenly the OSD stopped working and after landing the Status-LED is blinking fast       
 This means that either my code stopped working or that there is an hardware fault (ex: Voltage drops).
-If you're exeriencing this issue frequently, open an issue [here](https://github.com/SAMUD/KISS-OSD/issues) please.
+If you're experiencing this issue frequently, open an issue [here](https://github.com/SAMUD/KISS-OSD/issues) please.
