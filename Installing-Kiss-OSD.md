@@ -31,6 +31,6 @@
 * Select the right Programmer and Board in `Tools` in Arduino
   * Normally Arduino Uno with Atmega 328 as Board
 * Change the settings at the beginning of the file to your preferences
-  * Each setting is explained at the beginning of the `Kiss_OSD.ino` file or [here](https://github.com/SAMUD/KISS-OSD/wiki/OSD-Settings-in-*.ino-file-explained) in the wiki
+  * Each setting is explained at the beginning of the `Kiss_OSD.ino` file or [here](https://github.com/SAMUD/KISS-OSD/wiki/OSD-Settings-explained) in the wiki
 * Compile and flash it
 * Go out flying and be happy :)
