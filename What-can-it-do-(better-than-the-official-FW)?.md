@@ -1,7 +1,7 @@
 The version on the flyduino page is very basic. So I created this one:
 
 Either read the following or simply watch this: https://www.youtube.com/watch?v=3Pq3wR0w_7s&t=1s     
--->This is an older Video. The latest versions has a lot of changes compared to this video.
+and this: https://www.youtube.com/watch?v=QAWzdqvnvIc&feature=youtu.be
 
 ### What can it do? 
 * Three customizable display modes to adapt the OSD to your needs and preferences.
