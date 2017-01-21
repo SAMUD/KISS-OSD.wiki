@@ -78,7 +78,9 @@ Set the capacity of your battery. Setting this to 0 disables Capacity-Alarm.
 Set at how much percent of the battery-Capacity the alarms should start.     
 `const uint16_t StandbyCurrent;`    
 Here you can set the average consumption of all extra equipment plugged in in your quad.    
-The setting is done in mA @5V. Internally the OSD will then calculate the consumption with the actual Battery-Voltage and add this value to the actual current and the consumed capacity.
+The setting is done in mA @5V. Internally the OSD will then calculate the consumption with the actual Battery-Voltage and add this value to the actual current and the consumed capacity.    
+Example1: Kiss FC + Micro Minim OSD + Immersion HV VTX + x4rsb + Runcam + Kiss ESC 24A at idle --> 1500mA @5V    
+Example2: plus aditionally 16x WS2812b LEDs and Frsky GPS v2 --> 2000mA @5V    
   
 
 
