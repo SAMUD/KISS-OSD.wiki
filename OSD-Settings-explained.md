@@ -76,7 +76,9 @@ Set the capacity of your battery. Setting this to 0 disables Capacity-Alarm.
 `const uint8_t Capacity1st;`   
 `const uint8_t Capacity2nd;`
 Set at how much percent of the battery-Capacity the alarms should start. 
- 
+`const uint16_t StandbyCurrent;`    
+Here you can set the average consumption of all extra equipment plugged in in your quad.    
+The setting is done in mA @5V. Internally the OSD will then calculate the consumption with the actual Battery-Voltage and add this value to the actual current and the consumed capacity.
   
 
 
