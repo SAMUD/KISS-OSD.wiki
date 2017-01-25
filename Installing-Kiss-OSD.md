@@ -1,5 +1,6 @@
 ### Preparing your PC for the first time
 * [Download](https://www.arduino.cc/en/Main/OldSoftwareReleases) and install Arduino 1.0.5
+ * I also tested it with Arduino 1.8.1. Except some warnings it should also compile and upload the Sketch.
 * [Download](https://github.com/SAMUD/KISS-OSD/releases) the latest release:
    * Download the `Source code.zip`
 * Extract the downloaded Kiss_OSD folder and copy the `MAX7456` and `EEPROMEx` folder found in `KISS-OSD\Libraries` to your Arduino `libraries` folder
