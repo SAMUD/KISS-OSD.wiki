@@ -1,4 +1,4 @@
-**This is the old method for installing. Please use the new one [here](https://github.com/SAMUD/KISS-OSD/wiki/Installing-Kiss-OSD-%7C--new-method). It is much easier and faster.**
+**__This is the old method for installing. Please use the new one [here](https://github.com/SAMUD/KISS-OSD/wiki/Installing-Kiss-OSD-%7C--new-method). It is much easier and faster.__**
 
 
 
