@@ -3,8 +3,7 @@
 
 
 
-~~test~~
-### Preparing your PC for the first time
+~~### Preparing your PC for the first time
 * [Download](https://www.arduino.cc/en/Main/OldSoftwareReleases) and install Arduino 1.0.5
  * I also tested it with Arduino 1.8.1. Except some warnings it should also compile and upload the Sketch.
 * [Download](https://github.com/SAMUD/KISS-OSD/releases) the latest release:
@@ -40,5 +39,4 @@
 * Change the settings at the beginning of the file to your preferences
   * Each setting is explained at the beginning of the `Kiss_OSD.ino` file or [here](https://github.com/SAMUD/KISS-OSD/wiki/OSD-Settings-explained) in the wiki
 * Compile and flash it
-* Go out flying and be happy :)
-~~
+* Go out flying and be happy :)~~
