@@ -36,7 +36,6 @@
 
 ### Installing or updating Kiss-OSD
 * [Download](http://www.xda.mister-freeze.eu/SAMUD-OSD/) the latest release named `SAMUDOSD_V**` 
-   * If you want a release with your own Pilotname, contact me in the [FB-Group](https://www.facebook.com/groups/1624296364543353/) or on [rc-heli](https://www.rc-heli.de/board/showthread.php?t=255730)
 * Open XLoader , select the right Device, Com-Port and select the downloaded file
    * see above for downloading the Start_Package and using XLoader
 * Click on upload
