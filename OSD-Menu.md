@@ -6,6 +6,6 @@ To close the Menu just do Yaw right on the last page or Yaw left on the first pa
 To navigate in the menu use Pitch up and down.   
 Values can be changed with the Roll stick.   
 Pages can be changed with Yaw left and right.   
-To see a small overview of what setting is doing what look [here](https://github.com/SAMUD/KISS-OSD/wiki/OSD-Settings-explained)
+
 
 
