@@ -1,8 +1,8 @@
-###Open / Close the menu:
-You have to be dissarmed and do Yaw right to open the menu. When you arm your FC the menu will automatically close itself. Also you can close the menu page with `Yaw` when you go left at the first page or right at the last page.
+### Open / Close the menu:
+You have to be dissarmed and do Yaw right or Yaw left to open the menu. Yaw-Left will open the Kiss-FC-Menu and Yaw-Right will open the OSD-Menu.    
+To close the Menu just do Yaw right on the last page or Yaw left on the first page. For safety-reasons the menu will also close when you arm your Quadrocopter.  
 
-
-###In the menu:
+### In the menu:
 To navigate in the menu use Pitch up and down.   
 Values can be changed with the Roll stick.   
 Pages can be changed with Yaw left and right.   
