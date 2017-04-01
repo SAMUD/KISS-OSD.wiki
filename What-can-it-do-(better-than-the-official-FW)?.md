@@ -13,3 +13,4 @@ and this: https://www.youtube.com/watch?v=QAWzdqvnvIc&feature=youtu.be
 * You can show your Nickname
 * All settings can directly be changed without any PC. Just turn on your Quad, take your radio and googles and start setting up the OSD.
 * Displays statistics when you land (such as max amps, max watts, max RPM, etc.)
+* Change settings inside of the Kiss FC such as PIDs, Notch-Filter, Transponder ID, LED-Color and a lot of other stuff.
