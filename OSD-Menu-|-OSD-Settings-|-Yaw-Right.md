@@ -31,6 +31,7 @@ Channel between -500 and 500 --> mode 1
 Channel >-500                --> mode 3       
 
 `Screen offset`  If the OSD is not centered on the Video-Signal, use this to center it.     
+`Alt-Mode`  If your googles are cutting the first or last row and you can't get them both at the same time on the screen try to change this to 0. Exit the menu and reboot the OSD to apply changes.     
 `Name`  Change your Pilotname    
  
 
