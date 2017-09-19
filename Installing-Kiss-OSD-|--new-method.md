@@ -18,7 +18,7 @@
 * Download the latest version of `Start_Package_V*` [here](http://www.xda.mister-freeze.eu/SAMUD-OSD/) and unzip the package.
 * Open `XLoader.exe` inside the unzipped folder
    * Select the right COM-Port (if there is more than one, just unplug and replug your FTDI)   
-   * Select `Duemilanove/Nano(ATmega328)` as Device
+   * Select `Duemilanove/Nano(ATmega328)` as Device if you are using a normal minimOSD. Select `Uno(ATmega328)` if you are using a SteelePDB.
    * For the HEX-File, go into the downloaded folder and select 'FontFlasherVxxxxx.ino.hex'    
       * If you are using the SteelePDB use the Steele-Version. Otherwise use the "normal" version.   
       * If you want to flash the Steele PDB you will need to disconnect Port2-cable between FC and PDB and power up the Quad from battery and USB at the same time.   
