@@ -20,7 +20,8 @@
    * Select the right COM-Port (if there is more than one, just unplug and replug your FTDI)   
    * Select `Duemilanove/Nano(ATmega328)` as Device
    * For the HEX-File, go into the downloaded folder and select 'FontFlasherVxxxxx.ino.hex'    
-      * If you are using the SteelePDB use the Steele-Version. Otherwise use the "normal" version  
+      * If you are using the SteelePDB use the Steele-Version. Otherwise use the "normal" version.   
+      * If you want to flash the Steele PDB you will need to disconnect Port2-cable between FC and PDB and power up the Quad from battery and USB at the same time.   
 * Press Upload and wait until finished. Put on your googles and wait until you see a message saying "Font updated". This will take about 30 seconds.
 * You have installed the font. Now you can flash the SAMUDOSD:
 
