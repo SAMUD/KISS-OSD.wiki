@@ -22,7 +22,8 @@
    * For the HEX-File, go into the downloaded folder and select 'FontFlasherVxxxxx.ino.hex'    
       * If you are using the SteelePDB use the Steele-Version. Otherwise use the "normal" version.   
       * If you want to flash the Steele PDB you will need to disconnect Port2-cable between FC and PDB and power up the Quad from battery and USB at the same time.   
-* Press Upload and wait until finished. Put on your googles and wait until you see a message saying "Font updated". This will take about 30 seconds.
+* Press Upload and wait until finished. Put on your googles and wait until you see a message saying "Font updated". This will take about 30 seconds.    
+* If you are using a normal minimOSD it's now time to reset the Memory-chip. Simply flash the provided `clear_eeprom.ino.hex` and waituntil the status led tuns on and keeps on. (about 5sec after flashing).
 * You have installed the font. Now you can flash the SAMUDOSD:
 
 
