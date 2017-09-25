@@ -19,6 +19,8 @@
 ## Page 3,4,5 - Selected information on the main-screen
 Here you can select what you want to see on the main screen in each of the three Modes. The modes can be changed with Channel 5-8. To select which channel changes the Mode go to Page 6.   
 
+You can also select If you want to see Throttle or one of the available Aux-channels in the OSD (RSSI for example). To change which channel you want to Display, go on Page 6.
+
 ## Page 6 - Various
 `Margin Last Row`  In my Predator V2 googles I was unable to read the values written in the edges of the screen. With this the last Row can be pushed in the middle. Max allowed value is 3 when using the Timer.      
 `Magnetpolecount Motor`  This is used to calculate and Display the right RPMs. For ~2205 motors this is usually 14. Write 2 for displaying the ERPMs of your ESCs.
