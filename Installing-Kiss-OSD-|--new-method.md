@@ -2,7 +2,8 @@
 ###### This is only needed if you want to update the font or it is the first time flashing SAMUD OSD on this piece of hardware  
 * You will need:
   * FTDI-Adapter like [this](http://flyduino.net/USB-UART-Adapter-fuer-Autoquad-und-Multiwii) one  
-  * an MicroMinim OSD [(link)](http://flyduino.net/Micro-MinimOSD-KissFC-OSD-FW-preflashed-PAL), a Piggy-OSD or any other minimOSD-Hardware   
+  * an MicroMinim OSD [(link)](http://flyduino.net/Micro-MinimOSD-KissFC-OSD-FW-preflashed-PAL), a Piggy-OSD or any other minimOSD-Hardware    
+    * Some people also recommend [this](https://store.myairbot.com/fpv/microosd.html) one because it is resilient against voltage spikes.         
   * You can also use a Steele PDB (no need for a FTDI-Adapter then. Just a micro-usb cable)  
 * Connect the FTDI and OSD like this:   
 
