@@ -1,4 +1,4 @@
-###Downloads can be found here: https://github.com/SAMUD/KISS-OSD/releases/tag/1.3RC35
+### Downloads can be found here: https://github.com/SAMUD/KISS-OSD/releases/tag/1.3RC35
 
 ### Preparing the OSD for the first time
 ###### This is only needed if you want to update the font or it is the first time flashing SAMUD OSD on this piece of hardware  
